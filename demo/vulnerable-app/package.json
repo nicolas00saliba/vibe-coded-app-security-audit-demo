@@ -1,0 +1,5 @@
+{
+  "name": "app-demo-vibe-coded",
+  "private": true,
+  "dependencies": { "@supabase/supabase-js": "^2.0.0", "react": "^18.0.0" }
+}
